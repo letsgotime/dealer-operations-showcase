@@ -1,21 +1,23 @@
-<p align="center"><img src="assets/banner.png" alt="Paddock20 Dealer Operations showcase banner: one record per car, from purchase to delivery" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Paddock20 Dealer Operations showcase banner: dealer operations software with one record per car" width="100%"></p>
 
-<h3 align="center">One record per car, from purchase to delivery, with a 101-point inspection that works offline.</h3>
+<h3 align="center">One record per car, from purchase to delivery. A core platform we built, customized for each dealership.</h3>
 
-<p align="center"><img src="assets/badges/nextjs-16.svg" alt="Next.js 16" height="28"> <img src="assets/badges/react-19.svg" alt="React 19" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/nhtsa-vin-decode.svg" alt="NHTSA VIN decode" height="28"> <img src="assets/badges/vercel.svg" alt="Vercel" height="28"></p>
+Paddock20 Dealer Operations is dealer operations software that we built ourselves: a core platform that keeps one record per car from purchase to delivery, customized for each dealership.
+
+<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="28"> <img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/vin-decode.svg" alt="VIN decode" height="28"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>Before</b><br><br>A leading exotic and luxury dealership needed to know where each car is, who has the keys, what was checked and what is still open.</td>
-<td width="50%" valign="top"><b>Now</b><br><br>Every car sits on one record, from purchase to delivery. Each person sees the menus and permissions for their own role.</td>
+<td width="50%" valign="top"><b>Before</b><br><br>A dealership needs to know where each car is, who has the keys, what was checked and what is still open. Paddock20 has also built vehicle operations software that ran in production for an exotic and luxury automotive retailer and wholesaler.</td>
+<td width="50%" valign="top"><b>Now</b><br><br>Every car sits on one record, from purchase to delivery. We built the core, and we customize the rest for each dealership. Each person sees the menus and permissions for their own role.</td>
 </tr>
 </table>
 
 <h3><img src="assets/head-features.png" alt="Feature rundown" width="100%"></h3>
 
-15 features, grouped by what they do for the owner.
+15 features, grouped by what they do.
 
 <p align="center"><img src="assets/features.png" alt="The features, grouped by group name" width="100%"></p>
 
@@ -54,17 +56,19 @@
 <tr><td width="30%" valign="top"><b>Offline Ready</b></td><td valign="top">The app stays usable on a weak signal.</td></tr>
 </table>
 
-<h3><img src="assets/head-built.png" alt="How it is built" width="100%"></h3>
-
-**Stack.** Next.js 16 · React 19 · TypeScript · VIN decode through NHTSA · hosted on Vercel, with notices sent through an email service.
-
 <h3><img src="assets/head-screens.png" alt="Screens" width="100%"></h3>
 
-<p align="center"><img src="assets/screen-1.png" alt="Cover and vehicle list. The cover with the engine button, and the vehicle list with each car&#x27;s stock number, key status and check in button." width="100%"></p>
+<p align="center"><img src="assets/screen-1.png" alt="Know where you stand. The cover with the engine button, the demo role selector and the vehicle list, on sample data." width="100%"></p>
 
-<p align="center"><img src="assets/screen-2.png" alt="Know where you stand. Intake, Keys, Recon and Release, with the demo role selector for sample data." width="100%"></p>
+<p align="center"><img src="assets/screen-2.png" alt="The vehicle list. Each car shows its stock number, its key status and a check in button." width="100%"></p>
 
-<p align="center"><img src="assets/screen-3.png" alt="The vehicle list. Each car shows its stock number, its status and a check in button." width="100%"></p>
+<h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
+
+**Built with:** `Next.js` · `React` · `TypeScript` · `VIN decoding` · `Email notifications` · `Offline ready`
+
+<p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, VIN decoding, Email notifications, Offline ready" width="100%"></p>
+
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
 
 ---
 
